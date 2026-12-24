@@ -1,0 +1,54 @@
+/* Color direction: the portrait's cool rim light, amber key light and warm whites. */
+:root {
+  --teal: #55cbbf;
+  --teal-hover: #83ded3;
+  --amber: #e6a35d;
+  --amber-ink: #96531e;
+  --paper: #f4efe6;
+  --ink: #102b29;
+  --accent: var(--teal);
+  --text: var(--paper);
+  --muted: #aabbb7;
+  --line: #2d4541;
+}
+body, .hero.poster { background: #000; }
+.poster-title h1 { color: var(--paper); }
+.poster-role span { color: #d2b291; }
+.poster-menu:hover { border-color: var(--teal); }
+.poster-explore span { background: linear-gradient(var(--amber) 50%, #63554a 50%); }
+.section.project-exhibit { background: #091312; }
+.exhibit-meta #film-count, .exhibit-meta #project-type { color: var(--amber); }
+.exhibit-actions .scene-details { background: var(--paper); color: var(--ink); }
+.exhibit-actions .scene-details:hover { background: var(--teal); }
+.project-exhibit .scene-navigation .project-row.active { background: var(--teal); color: #0b2220; }
+.project-exhibit .scene-navigation .project-row.active .number { color: #153d39; }
+.exhibit-archive:hover, .exhibit-details:hover { color: var(--teal); }
+.demo-shell { background: var(--paper); color: #142725; border-color: #76918b; }
+.demo-top { background: #d9e7df; border-color: #b3c6bf; }
+.demo-mark > span { background: var(--amber-ink); }
+.demo-label { color: #235d59; border-color: #90ada5; }
+.demo-shell .demo-primary { background: #164b47; color: var(--paper); }
+.demo-shell .demo-primary:hover { background: #26675f; }
+.demo-output .output-dot.success { background: #267c70; }
+.schema-endpoint span { background: #b8ddd6; color: #153d39; }
+.json-preview { background: #102a29; color: var(--teal-hover); }
+.dossier { background: #0b1919; }
+.dossier .about-grid h2 em { color: var(--teal); }
+.dossier .about-grid h2 span { color: var(--amber); }
+.dossier .experience-list summary .label { color: var(--amber); }
+.dossier .about-copy .label, .toolkit .label { color: var(--amber); }
+.lab { background: #070f0f; }
+.lab .section-head h2 em { color: var(--teal); }
+.lab .section-head .label { color: var(--amber); }
+dialog { background: #102323; border-color: #365c56; }
+.result.selected, .result:hover { background: #1a3936; color: var(--teal); }
+#modal-type { color: var(--amber); }
+.section.end-card { background: #f1ece2; color: var(--ink); }
+.end-card h2 { color: var(--ink); }
+.end-card h2 span { color: var(--amber-ink); }
+.end-kicker { color: var(--amber-ink); }
+.end-email { background: #0c2222; color: var(--paper); }
+.end-email button { background: var(--teal); color: var(--ink); }
+.end-email button:hover { background: var(--teal-hover); }
+.end-card .end-links a:hover { color: #235d59; }
+.end-footer a:hover { color: #235d59; }
